@@ -39,7 +39,7 @@ I'm a **Software Engineer & UI/UX Designer** where design meets code. I design i
 
 | Project | What it is | Stack | Status |
 |---|---|---|---|
-| 🏡 **[VestaStay](https://kate544.github.io/VestaStay/)** | A Full-stack booking platform with a custom backend ([vesta-server](https://github.com/kate544/vesta-server)) and Paystack payments | ![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB) ![Node](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white) | ![Active](https://img.shields.io/badge/-Finished-FF5733) |
+| 🏡 **[Youths4Christ]()** | A Church Website with a Backend Payment | ![Private](https://img.shields.io/badge/-Private-555555?logo=github&logoColor=white) ![Active](https://img.shields.io/badge/-In_progress-FF5733) |
 | 🩺 **AfyaLink CCMS** | Currently building this one. Details stay under wraps while the repo is private | ![MERN](https://img.shields.io/badge/-MERN-20232A) | ![Private](https://img.shields.io/badge/-Private-555555?logo=github&logoColor=white) ![Active](https://img.shields.io/badge/-In_progress-FF5733) |
 
 ### 🤝 Collaboration
@@ -62,6 +62,7 @@ I'm a **Software Engineer & UI/UX Designer** where design meets code. I design i
 
 | Project | What it is | Stack |
 |---|---|---|
+| 🏡 **[VestaStay](https://kate544.github.io/VestaStay/)** | A Full-stack booking platform with a custom backend ([vesta-server](https://github.com/kate544/vesta-server)) and Paystack payments | ![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB) ![Node](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white) |
 | 🌐 **[My Portfolio](https://kate544.github.io/My-Portfolio/)** | My personal portfolio site | ![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB) ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?logo=tailwindcss&logoColor=white) |
 | ✅ **[ToDo List](https://kate544.github.io/ToDo-List)** | Task manager app | ![HTML](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) |
 | 🔐 **[Sample Login & Registration Form](https://kate544.github.io/React-login-registration-form)** | Login form UI and validation practice | ![HTML](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) |
