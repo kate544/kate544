@@ -27,7 +27,7 @@ I'm a **Software Engineer & UI/UX Designer** where design meets code. I design i
 | | |
 |---|---|
 | 📍 **Location** | Nairobi, Kenya |
-| 🚀 **Currently building** | **VestaStay** (booking platform) and **AfyaLink CCMS** (private) |
+| 🚀 **Currently building** | **Youths4Christ** (Church Website) and **AfyaLink CCMS** (private) |
 | 🎯 **Focus** | UI/UX Design · E-Commerce · API Integrations (M-Pesa / Paystack) |
 | 📫 **Reach me** | [kathryntokoli@gmail.com](mailto:kathryntokoli@gmail.com) |
 
@@ -39,7 +39,7 @@ I'm a **Software Engineer & UI/UX Designer** where design meets code. I design i
 
 | Project | What it is | Stack | Status |
 |---|---|---|---|
-| 🏡 **[Youths4Christ]()** | A Church Website with a Backend Payment | ![Private](https://img.shields.io/badge/-Private-555555?logo=github&logoColor=white) ![Active](https://img.shields.io/badge/-In_progress-FF5733) |
+| 🏡 **[Youths4Christ]()** | A Church Website with a Backend Payment | ![Private](https://img.shields.io/badge/-Private-555555?logo=github&logoColor=white) | ![MERN](https://img.shields.io/badge/-MERN-20232A) | ![Active](https://img.shields.io/badge/-In_progress-FF5733) |
 | 🩺 **AfyaLink CCMS** | Currently building this one. Details stay under wraps while the repo is private | ![MERN](https://img.shields.io/badge/-MERN-20232A) | ![Private](https://img.shields.io/badge/-Private-555555?logo=github&logoColor=white) ![Active](https://img.shields.io/badge/-In_progress-FF5733) |
 
 ### 🤝 Collaboration
