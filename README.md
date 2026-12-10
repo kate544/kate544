@@ -39,8 +39,8 @@ I'm a **Software Engineer & UI/UX Designer** where design meets code. I design i
 
 | Project | What it is | Stack | Status |
 |---|---|---|---|
-| 🏡 **[Youths4Christ]()** | A Church Website with a Backend Payment | ![MERN](https://img.shields.io/badge/-MERN-20232A) | ![Private](https://img.shields.io/badge/-Private-555555?logo=github&logoColor=white) | ![Active](https://img.shields.io/badge/-In_progress-FF5733) |
-| 🩺 **AfyaLink CCMS** | Currently building this one. Details stay under wraps while the repo is private | ![MERN](https://img.shields.io/badge/-MERN-20232A) | ![Private](https://img.shields.io/badge/-Private-555555?logo=github&logoColor=white) ![Active](https://img.shields.io/badge/-In_progress-FF5733) |
+| 🏡 **[Youths4Christ]()** | A Church Website with a Backend Payment Currently building this one. Details stay under wraps while the repo is private |![MERN](https://img.shields.io/badge/-MERN-20232A) | ![Private](https://img.shields.io/badge/-Private-555555?logo=github&logoColor=white) | ![Active](https://img.shields.io/badge/-In_progress-FF5733) |
+| 🩺 **AfyaLink CCMS** | Currently building this one. Details stay under wraps while the repo is private |![MERN](https://img.shields.io/badge/-MERN-20232A) | ![Private](https://img.shields.io/badge/-Private-555555?logo=github&logoColor=white) ![Active](https://img.shields.io/badge/-In_progress-FF5733) |
 
 ### 🤝 Collaboration
 
